@@ -83,7 +83,7 @@ Day 4: Install the controls for the user to interact with the game. Style the fr
 - [ ] Add shadow on the maze wall
 - [ ] Have a styled Canvas, nice looking controls and title
 
-###Bonus featurn
+### Bonus feature
 
 ![index](https://github.com/jeffliang0318/Ball-in-Maze/blob/master/img/shorter_smoother.gif)
 
